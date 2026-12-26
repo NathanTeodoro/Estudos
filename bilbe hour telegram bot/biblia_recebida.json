@@ -1,0 +1,135 @@
+[
+  {
+    "abbrev": "gn",
+    "book": "Gênesis",
+    "chapters": {
+      "1": {
+        "1": "No princípio, criou Deus os céus e a terra.",
+        "3": "E disse Deus: Haja luz; e houve luz.",
+        "28": "E Deus os abençoou e lhes disse: Sede férteis, multiplicai-vos, enchei a terra e sujeitai-a."
+      }
+    }
+  },
+  {
+    "abbrev": "sl",
+    "book": "Salmos",
+    "chapters": {
+      "23": {
+        "1": "O Senhor é o meu pastor; nada me faltará.",
+        "2": "Deita-me faz em verdes pastos, guia-me mansamente a águas tranquilas.",
+        "3": "Refrigera a minha alma; guia-me pelas veredas da justiça por amor do seu nome.",
+        "4": "Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; a tua vara e o teu cajado me consolam."
+      },
+      "27": {
+        "1": "O Senhor é a minha luz e a minha salvação; a quem temerei? O Senhor é a força da minha vida; de quem me recearei?"
+      },
+      "121": {
+        "1": "Elevo os meus olhos para os montes: de onde me virá o socorro?",
+        "2": "O meu socorro vem do Senhor, que fez o céu e a terra."
+      }
+    }
+  },
+  {
+    "abbrev": "pv",
+    "book": "Provérbios",
+    "chapters": {
+      "1": {
+        "7": "O temor do Senhor é o princípio do conhecimento; os loucos desprezam a sabedoria e a instrução."
+      },
+      "3": {
+        "5": "Confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento.",
+        "6": "Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas."
+      }
+    }
+  },
+  {
+    "abbrev": "is",
+    "book": "Isaías",
+    "chapters": {
+      "9": {
+        "6": "Porque um menino nos nasceu, um filho se nos deu; e o governo estará sobre os seus ombros; e o seu nome será Maravilhoso Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz."
+      },
+      "40": {
+        "31": "Mas os que esperam no Senhor renovarão as suas forças; voarão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão."
+      },
+      "41": {
+        "10": "Não temas, porque eu sou contigo; não te assombres, porque eu sou o teu Deus; eu te fortaleço, e te ajudo, e te sustento com a destra da minha justiça."
+      }
+    }
+  },
+  {
+    "abbrev": "jr",
+    "book": "Jeremias",
+    "chapters": {
+      "29": {
+        "11": "Porque eu bem sei os pensamentos que tenho a vosso respeito, diz o Senhor; pensamentos de paz, e não de mal, para vos dar o fim que esperais."
+      }
+    }
+  },
+  {
+    "abbrev": "mt",
+    "book": "Mateus",
+    "chapters": {
+      "5": {
+        "14": "Vós sois a luz do mundo; não se pode esconder uma cidade edificada sobre um monte.",
+        "16": "Assim resplandeça a vossa luz diante dos homens, para que vejam as vossas boas obras e glorifiquem a vosso Pai, que está nos céus."
+      },
+      "6": {
+        "33": "Buscai primeiro o Reino de Deus, e a sua justiça, e todas estas coisas vos serão acrescentadas."
+      },
+      "11": {
+        "28": "Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.",
+        "29": "Tomai sobre vós o meu jugo, e aprendei de mim, que sou manso e humilde de coração; e encontrareis descanso para as vossas almas."
+      }
+    }
+  },
+  {
+    "abbrev": "jo",
+    "book": "João",
+    "chapters": {
+      "1": {
+        "1": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
+      },
+      "3": {
+        "16": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não perca, mas tenha a vida eterna."
+      },
+      "14": {
+        "6": "Eu sou o caminho, a verdade e a vida; ninguém vem ao Pai senão por mim.",
+        "27": "Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá. Não se turbe o vosso coração, nem se atemorize."
+      }
+    }
+  },
+  {
+    "abbrev": "rm",
+    "book": "Romanos",
+    "chapters": {
+      "8": {
+        "28": "E sabemos que todas as coisas cooperam para o bem daqueles que amam a Deus, daqueles que são chamados segundo o seu propósito.",
+        "38": "Porque estou certo de que, nem a morte, nem a vida, nem os anjos, nem os principados, nem as potestades, nem o presente, nem o porvir... nos poderá separar do amor de Deus, que está em Cristo Jesus nosso Senhor."
+      },
+      "12": {
+        "2": "E não vos conformeis com este mundo, mas transformai-vos pela renovação do vosso entendimento, para que experimenteis qual seja a boa, agradável, e perfeita vontade de Deus."
+      }
+    }
+  },
+  {
+    "abbrev": "1co",
+    "book": "1 Coríntios",
+    "chapters": {
+      "13": {
+        "4": "O amor é paciente, o amor é bondoso. Não inveja, não se vangloria, não se orgulha.",
+        "13": "Agora, pois, permanecem a fé, a esperança e o amor, estes três; mas o maior destes é o amor."
+      }
+    }
+  },
+  {
+    "abbrev": "fp",
+    "book": "Filipenses",
+    "chapters": {
+      "4": {
+        "6": "Não estejais inquietos por coisa alguma; antes as vossas petições sejam em tudo conhecidas diante de Deus pela oração e súplica, com ação de graças.",
+        "13": "Posso todas as coisas naquele que me fortalece."
+      }
+    }
+  }
+]
