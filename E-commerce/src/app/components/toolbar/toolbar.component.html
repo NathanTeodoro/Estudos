@@ -1,154 +1,91 @@
-<mat-toolbar>
-    <button mat-button [matMenuTriggerFor]="Menu">Menu ☰</button>
-<mat-menu #Menu="matMenu">
-  <button mat-menu-item [matMenuTriggerFor]="Fones">Fones de ouvido</button>
-  <button mat-menu-item [matMenuTriggerFor]="CabosUSB">Cabos USB</button>
-  <button mat-menu-item [matMenuTriggerFor]="VideoGames">Video Games</button>
-  <button mat-menu-item [matMenuTriggerFor]="Celulares">Celulares</button>
-  <button mat-menu-item [matMenuTriggerFor]="Tablets">Tablets</button>
-  <button mat-menu-item [matMenuTriggerFor]="Roteadores">Roteadores</button>
-  <button mat-menu-item [matMenuTriggerFor]="Notebooks">Notebooks</button>
-  <button mat-menu-item [matMenuTriggerFor]="Carregadores">Carregadores</button>
-  <button mat-menu-item [matMenuTriggerFor]="TVS">TV's</button>
-  
-</mat-menu>
-
-<mat-menu #Fones="matMenu">
-  <button mat-menu-item>Fones com fio</button>
-  <button mat-menu-item>Fones sem fio</button>
-  <button mat-menu-item>Headsets com fio</button>
-  <button mat-menu-item>Headsets sem fio</button>
-  
-</mat-menu>
-
-<mat-menu #CabosUSB="matMenu">
-  <button mat-menu-item>Cabos com fio</button>
-  <button mat-menu-item>Sem sem fio</button>
-  <button mat-menu-item>Tipo C</button>
-  <button mat-menu-item>Cabos Antigos</button>
-  <button mat-menu-item>Cabos Iphone</button>
-  
-</mat-menu>
-
-<mat-menu #VideoGames="matMenu">
-  <button mat-menu-item [matMenuTriggerFor]="Microsoft">Microsoft</button>
-  <button mat-menu-item>Sony</button>
-  <button mat-menu-item>Nintendo</button>
-  <button mat-menu-item>Sega</button>
-</mat-menu>
-<mat-menu #Microsoft="matMenu">
-  <button mat-menu-item>Xbox</button>
-  <button mat-menu-item>Xbox360</button>
-  <button mat-menu-item [matMenuTriggerFor]="XboxOne">XboxONE</button>
-  <button mat-menu-item [matMenuTriggerFor]="XboxSeries">XboxSeries</button>
-  
-</mat-menu>
-<mat-menu #XboxOne="matMenu">
-  <button mat-menu-item>X</button>
-  <button mat-menu-item>S</button>
-  <button mat-menu-item>Elite</button>
-  <button mat-menu-item>All DIgital</button>
-
-
-</mat-menu>
-<mat-menu #XboxSeries="matMenu">
-  <button mat-menu-item>X</button>
-  <button mat-menu-item>S</button>
-  
-
-
-</mat-menu>
-
-<mat-menu #Celulares="matMenu">
-  <button mat-menu-item>Apple</button>
-  <button mat-menu-item>Samsung</button>
-  <button mat-menu-item>Lenovo</button>
-  <button mat-menu-item>LG</button>
-  <button mat-menu-item>Xiaomi</button>
-  <button mat-menu-item>Hauwei</button>
-  <button mat-menu-item>Asus</button>
-  <button mat-menu-item>Nokia</button>
-  <button mat-menu-item>Positivo</button>
-  
-</mat-menu>
-
-<mat-menu #Tablets="matMenu">
-  <button mat-menu-item>Apple</button>
-  <button mat-menu-item>Xiaomi</button>
-  <button mat-menu-item>Multilaser</button>
-  <button mat-menu-item>Positivo</button>
-  <button mat-menu-item>Motorola</button>
-  <button mat-menu-item>Lenovo</button>
-  <button mat-menu-item>Philco</button>
-  <button mat-menu-item>Microsoft</button>
-  <button mat-menu-item>Nokia</button>
-  
-</mat-menu>
-<mat-menu #Roteadores="matMenu">
-  <button mat-menu-item>ASUS</button>
-  <button mat-menu-item>TP-link</button>
-  <button mat-menu-item>Tenda</button>
-  <button mat-menu-item>Intelbras</button>
-  <button mat-menu-item>MERCUSYS</button>
-  <button mat-menu-item>Xiaomi</button>
-  <button mat-menu-item>Multilaser</button>
-</mat-menu>
-<mat-menu #Notebooks="matMenu">
-  <button mat-menu-item>Acer</button>
-  <button mat-menu-item>Dell</button>
-  <button mat-menu-item>Samsung</button>
-  <button mat-menu-item>Asus</button>
-  <button mat-menu-item>Lenovo</button>
-  <button mat-menu-item>Vaio</button>
-  <button mat-menu-item>LG</button>
-  <button mat-menu-item>Apple</button>
-  <button mat-menu-item>Positivo</button>
-  <button mat-menu-item>Multilaser</button>
-</mat-menu>
-<mat-menu #Carregadores="matMenu">
-  <button mat-menu-item>Typo C</button>
-  <button mat-menu-item>Iphones</button>
-  <button mat-menu-item>Notebooks</button>
-</mat-menu>
-<mat-menu #TVS="matMenu">
-  <button mat-menu-item>LG</button>
-  <button mat-menu-item>Samsung</button>
-  <button mat-menu-item>Philips</button>
-  <button mat-menu-item>TCL</button>
-  <button mat-menu-item>Philco</button>
-  <button mat-menu-item>AOC</button>
-  <button mat-menu-item>Toshiba</button>
-  <button mat-menu-item>Panasonic</button>
-  <button mat-menu-item>Multilaser</button>
-
-</mat-menu>
-
-
-    <a routerLink="/home" routerLinkActive="active" style="text-decoration: none;">  
-    <span class="title">Big Tech Store</span>
-    </a>
-    <span class="example-spacer"></span>
-    <div class="example-button-container">
-    </div>
-    <a routerLink="/home" routerLinkActive="active">
-      <button mat-icon-button class="example-icon" aria-label="Example icon button with a home icon">
-      <mat-icon>home</mat-icon>
-    </button>
+<mat-toolbar class="toolbar">
+  <!-- Marca / logo -->
+  <a routerLink="/home" class="brand" routerLinkActive="active">
+    <span class="brand-mark">BTS</span>
+    <span class="brand-name">Big<span class="brand-accent">Tech</span> Store</span>
   </a>
-      <a routerLink="/produtos" routerLinkActive="active">
-      <button mat-icon-button class="example-icon" aria-label="Example icon-button with heart icon">
-        <mat-icon>search</mat-icon>
-      </button>
-      </a>
-      <a routerLink="/carrinho">
-      <button mat-icon-button class="example-icon" aria-label="Example icon-button with share icon">
-        <mat-icon>shopping_cart</mat-icon>
-      </button>
-      </a>
-    <button mat-icon-button class="example-icon" aria-label="Example icon-button with share icon">
-      <mat-icon>account_circle</mat-icon>
+
+  <!-- Busca (desktop) -->
+  <div class="search-wrap" fxFlexHidePlaceholder>
+    <input
+      type="search"
+      placeholder="Buscar produtos…"
+      [(ngModel)]="termoBusca"
+      (input)="onBuscar()"
+      class="search-input"
+      aria-label="Buscar"
+    />
+    <button mat-icon-button class="search-clear" *ngIf="termoBusca" (click)="limparBusca()">
+      <mat-icon>close</mat-icon>
     </button>
-    <button mat-icon-button class="example-icon" aria-label="Example icon-button with share icon">
+  </div>
+
+  <span class="spacer"></span>
+
+  <!-- Ações: favoritos, perfil, sair (apenas ícones em desktop) -->
+  <button mat-icon-button class="icon-btn" aria-label="Favoritos">
+    <mat-icon>favorite_border</mat-icon>
+  </button>
+  <button mat-icon-button class="icon-btn" aria-label="Conta">
+    <mat-icon>person_outline</mat-icon>
+  </button>
+  <button mat-icon-button class="icon-btn" aria-label="Sair">
     <mat-icon>exit_to_app</mat-icon>
+  </button>
+
+  <!-- Carrinho com badge -->
+  <a routerLink="/carrinho" class="cart-wrap" routerLinkActive="active">
+    <button mat-icon-button class="icon-btn cart-btn" aria-label="Carrinho">
+      <mat-icon>shopping_cart</mat-icon>
+      <span class="badge" *ngIf="carrinhoCount > 0">{{ carrinhoCount }}</span>
     </button>
-  </mat-toolbar>
+    <span class="cart-label" fxFlexHide>Carrinho</span>
+  </a>
+
+  <!-- Menu mobile (hamburger) -->
+  <button
+    mat-icon-button
+    class="menu-btn"
+    (click)="toggleMenu()"
+    [attr.aria-expanded]="menuAberto"
+    aria-label="Abrir menu"
+  >
+    <mat-icon>{{ menuAberto ? 'close' : 'menu' }}</mat-icon>
+  </button>
+</mat-toolbar>
+
+<!-- Overlay do menu mobile -->
+<div class="backdrop" *ngIf="menuAberto" (click)="fecharMenu()"></div>
+
+<nav class="mobile-menu" *ngIf="menuAberto" [class.open]="menuAberto">
+  <div class="menu-header">
+    <h3>Categorias</h3>
+    <button mat-icon-button class="menu-close" (click)="fecharMenu()">
+      <mat-icon>close</mat-icon>
+    </button>
+  </div>
+  <ul class="menu-list">
+    <li *ngFor="let cat of categorias">
+      <button class="menu-item" (click)="irCategoria(cat)">
+        {{ rotuloCategoria(cat) }}
+      </button>
+    </li>
+  </ul>
+  <div class="menu-divider"></div>
+  <ul class="menu-list menu-actions">
+    <li>
+      <a class="menu-item" routerLink="/home" (click)="fecharMenu()">Início</a>
+    </li>
+    <li>
+      <a class="menu-item" routerLink="/produtos" (click)="fecharMenu()">Todos os produtos</a>
+    </li>
+    <li>
+      <a class="menu-item" routerLink="/carrinho" (click)="fecharMenu()">
+        Meu carrinho <span class="badge">{{ carrinhoCount }}</span>
+      </a>
+    </li>
+    <li>
+      <button class="menu-item" (click)="fecharMenu()">Entrar / Criar conta</button>
+    </li>
+  </ul>
+</nav>

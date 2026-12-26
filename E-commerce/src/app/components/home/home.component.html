@@ -1,4 +1,78 @@
 <app-toolbar></app-toolbar>
-<app-carousel></app-carousel>
-<app-itens></app-itens>
-<router-outlet></router-outlet>
+
+<main class="home">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-kicker">Novidades da semana</span>
+      <h1>Tecnologia que cabe no seu bolso.</h1>
+      <p>
+        Fones, cabos, carregadores, consoles e muito mais com entrega rápida e
+        preço direto de fábrica.
+      </p>
+      <div class="hero-actions">
+        <a routerLink="/produtos" class="btn btn-primary">Ver todos os produtos</a>
+        <a routerLink="/carrinho" class="btn btn-outline">Meu carrinho</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img
+        [src]="'/assets/Apple-MacBook-Pro-M2.jpg'"
+        alt="MacBook Pro"
+        class="hero-img"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <!-- Categorias rapidas -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Categorias</h2>
+      <a routerLink="/produtos" class="ver-todos">Ver todas <span>→</span></a>
+    </div>
+    <div class="chips">
+      <button
+        class="chip"
+        *ngFor="let cat of categorias"
+        (click)="irCategoria(cat)"
+      >
+        {{ rotuloCategoria(cat) }}
+      </button>
+    </div>
+  </section>
+
+  <!-- Destaques -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Destaques</h2>
+    </div>
+    <div class="grid" *ngIf="destaques.length; else vazio">
+      <article class="card" *ngFor="let p of destaques; trackBy: trackById">
+        <div class="card-media">
+          <img
+            [src]="'/assets/imagens/' + p.img"
+            [alt]="p.titulo"
+            class="card-img"
+            loading="lazy"
+            onerror="this.src='/assets/Apple-MacBook-Pro-M2.jpg'"
+          />
+          <span class="badge-cat">{{ rotuloCategoria(p.categoria) }}</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">{{ p.titulo }}</h3>
+          <div class="card-price">
+            <span class="price">{{ p.valor | currency : 'BRL' : 'R$' : '1.2' }}</span>
+          </div>
+          <button class="btn-add" (click)="adicionar(p)">
+            <mat-icon>add_shopping_cart</mat-icon>
+            <span>Comprar</span>
+          </button>
+        </div>
+      </article>
+    </div>
+    <ng-template #vazio>
+      <div class="empty">Nenhum destaque disponível.</div>
+    </ng-template>
+  </section>
+</main>

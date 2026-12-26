@@ -1,15 +1,29 @@
-<c-carousel class="carousel" [touch]='true'[wrap]="true" [transition]="'crossfade'">
-    <c-carousel-inner>
-      <c-carousel-control class="prev" [routerLink] caption="Previous" direction="prev">&lt;</c-carousel-control>
-      <c-carousel-control class="next" [routerLink] caption="Next" direction="next">&gt;</c-carousel-control>
-      <c-carousel-item *ngFor="let slide of slides index as inj">
-        <img
-          [src]="slide.src"
-          alt="{{slide.title}}"
-          class="d-block"
-          loading="lazy"
-        />
-        
-      </c-carousel-item>
-      </c-carousel-inner>
-    </c-carousel>
+<c-carousel
+  class="carousel"
+  [touch]="true"
+  [wrap]="true"
+  [transition]="'crossfade'"
+  [interval]="5000"
+>
+  <c-carousel-inner>
+    <c-carousel-control class="carousel-control prev" caption="Anterior" direction="prev">
+      <mat-icon>chevron_left</mat-icon>
+    </c-carousel-control>
+    <c-carousel-control class="carousel-control next" caption="Próximo" direction="next">
+      <mat-icon>chevron_right</mat-icon>
+    </c-carousel-control>
+    <c-carousel-item *ngFor="let slide of slides">
+      <img
+        [src]="slide.src"
+        [alt]="slide.title"
+        class="carousel-img"
+        loading="lazy"
+      />
+      <div class="carousel-caption">
+        <span class="badge-cat">{{ slide.category }}</span>
+        <h3>{{ slide.title }}</h3>
+        <p>{{ slide.subtitle }}</p>
+      </div>
+    </c-carousel-item>
+  </c-carousel-inner>
+</c-carousel>

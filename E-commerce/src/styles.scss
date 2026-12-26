@@ -1,4 +1,186 @@
-/* You can add global styles to this file, and also import other style files */
+/* ==========================================================================
+   BIG TECH STORE — Tema global moderno (mobile-first)
+   ========================================================================== */
 
-html, body { height: 100%; }
-body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+/* Variáveis de cor e design system */
+:root {
+  --bt-primary: #6366f1;        // índigo moderno
+  --bt-primary-hover: #4f46e5;
+  --bt-primary-light: #e0e7ff;
+  --bt-secondary: #0f172a;      // slate escuro
+  --bt-accent: #22d3ee;         // ciano para destaques
+  --bt-success: #10b981;
+  --bt-warning: #f59e0b;
+  --bt-danger: #ef4444;
+
+  --bt-bg: #f8fafc;             // fundo quase branco / cinza muito claro
+  --bt-surface: #ffffff;
+  --bt-card-bg: #ffffff;
+
+  --bt-text: #0f172a;           // texto primário
+  --bt-text-muted: #64748b;     // texto secundário
+  --bt-text-light: #94a3b8;
+
+  --bt-border: #e2e8f0;
+  --bt-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+               0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --bt-shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+                  0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --bt-radius: 16px;
+  --bt-radius-sm: 8px;
+  --bt-transition: 0.25s ease;
+
+  --bt-nav-height: 64px;
+  --bt-toolbar-z: 1050;
+  --bt-drawer-z: 1100;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bt-bg);
+  color: var(--bt-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Tipografia */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 0.75rem 0;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--bt-secondary);
+}
+
+h1 { font-size: 1.875rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+
+p { margin: 0 0 0.75rem 0; color: var(--bt-text-muted); }
+a { color: inherit; text-decoration: none; }
+
+/* Utilitários */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.btn-reset {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Placeholder para imagem quando não houver */
+.img-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bt-text-light);
+  font-size: 0.875rem;
+  overflow: hidden;
+}
+
+.img-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Skeleton simples */
+.skeleton {
+  background: linear-gradient(90deg, #e2e8f0 25%, #cbd5e1 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--bt-radius-sm);
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Scrollbar custom (webkit) */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* Material touch target mínimo */
+button.mat-icon-button,
+button.mat-button,
+.mat-mdc-button,
+.mat-mdc-icon-button {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* Links de navegação ativos */
+a.router-link-active,
+.router-link-active {
+  color: var(--bt-primary);
+}
+
+/* Overlay de fundo para drawer/mobile */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(2px);
+  z-index: var(--bt-drawer-z);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--bt-transition);
+}
+.backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Badge (carrinho) */
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 10px;
+  background: var(--bt-danger);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
